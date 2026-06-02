@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\services\\auth.service.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\services\\auth.service.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\auth.middleware.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\middlewares\\auth.middleware.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\routes\\auth.routes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\routes\\auth.routes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\controllers\\auth.controller.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\controllers\\auth.controller.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\validate.middleware.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\middlewares\\validate.middleware.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\rateLimit.middleware.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\middlewares\\rateLimit.middleware.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\config\\db.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1DC79A8C-0CBB-43B5-8FA9-05356E08EB57}|ShopDienTuAPI\\ShopDienTuAPI.njsproj|solutionrelative:ShopDienTuAPI\\config\\db.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\package.json",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\package.json",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\package.json",
+              "RelativeToolTip": "ShopDienTuAPI\\package.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-02T17:38:58.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "auth.routes.js",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\routes\\auth.routes.js",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\routes\\auth.routes.js",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\routes\\auth.routes.js",
+              "RelativeToolTip": "ShopDienTuAPI\\routes\\auth.routes.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T17:38:42.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "auth.controller.js",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\controllers\\auth.controller.js",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\controllers\\auth.controller.js",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\controllers\\auth.controller.js",
+              "RelativeToolTip": "ShopDienTuAPI\\controllers\\auth.controller.js",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAQwFoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T17:38:25.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "auth.service.js",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\services\\auth.service.js",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\services\\auth.service.js",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\services\\auth.service.js",
+              "RelativeToolTip": "ShopDienTuAPI\\services\\auth.service.js",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAQwBgAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T17:38:10.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "auth.middleware.js",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\auth.middleware.js",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\middlewares\\auth.middleware.js",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\auth.middleware.js",
+              "RelativeToolTip": "ShopDienTuAPI\\middlewares\\auth.middleware.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T17:37:54.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "validate.middleware.js",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\validate.middleware.js",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\middlewares\\validate.middleware.js",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\validate.middleware.js",
+              "RelativeToolTip": "ShopDienTuAPI\\middlewares\\validate.middleware.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T17:37:38.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "server.js",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\server.js",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\server.js",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\server.js",
+              "RelativeToolTip": "ShopDienTuAPI\\server.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T17:31:45.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\.env",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\.env",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\.env",
+              "RelativeToolTip": "ShopDienTuAPI\\.env",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-02T17:36:12.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "rateLimit.middleware.js",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\rateLimit.middleware.js",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\middlewares\\rateLimit.middleware.js",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\middlewares\\rateLimit.middleware.js",
+              "RelativeToolTip": "ShopDienTuAPI\\middlewares\\rateLimit.middleware.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T17:37:18.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "db.js",
+              "DocumentMoniker": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\config\\db.js",
+              "RelativeDocumentMoniker": "ShopDienTuAPI\\config\\db.js",
+              "ToolTip": "C:\\Users\\Huy\\source\\repos\\ShopDienTuAPI\\ShopDienTuAPI\\config\\db.js",
+              "RelativeToolTip": "ShopDienTuAPI\\config\\db.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-02T17:37:02.959Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
